@@ -16,7 +16,7 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry){
                 registry.addMapping("/**")
-                        .allowedOrigins("http://localhost:-la-ruta-de-front-dada-por-vercel!!!")
+                        .allowedOrigins("https://backend-fs-d-k547.onrender.com")
                         .allowedMethods("GET","POST","PUT","DELETE")
                         .allowedHeaders("*"); //Permite las solicitudes entrantes
             }
